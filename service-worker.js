@@ -1,4 +1,4 @@
-const CACHE_NAME = "prayer-times-v3";
+const CACHE_NAME = "prayer-times-v4";
 const toCache = [
   ".",
   "index.html",
